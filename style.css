@@ -1,0 +1,158 @@
+ * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #cfd9ff, #e8f0ff);
+    color: #333;
+    padding: 20px;
+}
+
+.container {
+    max-width: 1000px;
+    margin: auto;
+}
+
+
+.header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.header h1 {
+    font-size: 2em;
+    color: #2c2c2c;
+}
+
+.header p {
+    font-size: 1em;
+    color: #555;
+}
+
+
+.search-box {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.search-box input {
+    padding: 10px;
+    width: 250px;
+    border: 1px solid #b8c6ff;
+    border-radius: 6px;
+    outline: none;
+}
+
+.search-box button {
+    padding: 10px 16px;
+    border: none;
+    background-color: #5f7eea;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+
+.error {
+    background: #e74c3c;
+    color: white;
+    padding: 10px;
+    text-align: center;
+    border-radius: 6px;
+    margin-bottom: 15px;
+}
+
+.loading {
+    color: #333;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+
+.current-weather,
+.forecast-section {
+    background: #95edf2;
+    padding: 20px;
+    border-radius: 14px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+}
+
+/
+.current-main {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.weather-icon {
+    font-size: 4em;
+}
+
+.temperature {
+    font-size: 2.2em;
+    font-weight: bold;
+}
+
+.description {
+    color: #555;
+}
+
+.weather-details {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.detail-item {
+    flex: 1;
+    min-width: 120px;
+    background: #bd9aff;
+    padding: 12px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.value {
+    font-weight: bold;
+    font-size: 1.1em;
+}
+
+
+.hourly-forecast {
+    display: flex;
+    gap: 10px;
+    overflow-x: auto;
+}
+
+.hourly-item {
+    min-width: 90px;
+    background: #f8c8dc;
+    padding: 10px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+
+.daily-forecast {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.daily-item {
+    flex: 1;
+    min-width: 100px;
+    background: #c8f8dc;
+    padding: 12px;
+    border-radius: 10px;
+    text-align: center;
+}
+ 
